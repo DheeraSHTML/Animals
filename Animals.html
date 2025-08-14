@@ -1,0 +1,61 @@
+<html>
+    <head>
+        <title>
+            Animals
+        </title>
+    </head>
+    <style>
+        body{
+            text-align: center;
+        }
+        nav{
+            background-color: aqua;
+            padding: 5px;
+        }
+        ul{
+            padding: 0px;
+            margin: 0px;
+            overflow: hidden;
+        }
+        li{
+            float: left;
+        }
+        li a{
+            display: block;
+        }
+        li a:hover{
+            background-color: darkorange;
+        }
+    </style>
+    <body>
+        <nav>
+            <ul>
+                <li><a href="https://factanimal.com/animal-facts/">Animal Facts</a></li>
+                <br/>
+                <li><a href="https://animals.in.net/">Encyclopedia</a></li>
+                <br/>
+                <li><a href="https://www.britannica.com/animal/animal">Information</a></li>
+            </ul>
+        </nav>
+        <h2>Dogs and cats!</h2>
+        <img src="https://cdn.wallpapersafari.com/16/63/q1wmb3.jpg">
+        <br/>
+        <button onclick="dog();">Read more</button>
+        <p id="dog-info"></p>
+        <br/>
+        <img src="https://wallpaperaccess.com/full/1209420.jpg">
+        <br/>
+        <button onclick="cat();">Read more</button>
+        <p id="cat-info"></p>
+        <script>
+            function dog(){
+                document.getElementById("dog-info").innerHTML=
+                "Dogs are a domesticated animal and they are often reffered to as 'man's best friend.'."
+            }
+            function cat(){
+                document.getElementById("cat-info").innerHTML=
+                "Cats are animals with paws and whiskers. They are domesticated animals."
+            }
+        </script>
+    </body>
+</html>
